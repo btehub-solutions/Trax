@@ -138,7 +138,7 @@ export const menuGroups: MenuGroup[] = [
 ]
 
 export const menuSocials = [
-  { label: 'X (Twitter)', href: 'https://x.com/traxnewsng?s=11', placeholder: false },
+  { label: 'X (Twitter)', href: 'https://x.com/trax_newsng', placeholder: false },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/traxnewsng', placeholder: false },
   { label: 'Instagram', href: 'https://www.instagram.com/trax_newsng?stkn=am9pMm92MXJpbnVh', placeholder: false },
   { label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61593926825413', placeholder: false },

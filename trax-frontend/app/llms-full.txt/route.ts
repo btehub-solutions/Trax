@@ -31,7 +31,7 @@ This document provides a comprehensive textual index of Trax's coverage of tech 
 - **Focus**: Nigerian Startups, African Venture Capital, Pan-African Innovation, Global Tech Corridors, Tech Policy, Events & Ecosystem Intelligence
 - **Editorial Email**: traxnewsng@gmail.com
 - **Verified Social Media**:
-  - X (Twitter): https://x.com/traxnewsng
+  - X (Twitter): https://x.com/trax_newsng
   - LinkedIn: https://www.linkedin.com/in/traxnewsng
   - Instagram: https://www.instagram.com/trax_newsng
   - Facebook: https://www.facebook.com/profile.php?id=61593926825413

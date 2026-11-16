@@ -36,7 +36,7 @@ Trax is an independent tech media platform and intelligence newsroom covering te
 - **Coverage Region**: Nigeria, Pan-Africa, Global Emerging & Developed Tech Corridors
 - **Official Contact**: traxnewsng@gmail.com
 - **Official Social Channels**:
-  - X (Twitter): https://x.com/traxnewsng
+  - X (Twitter): https://x.com/trax_newsng
   - LinkedIn: https://www.linkedin.com/in/traxnewsng
   - Instagram: https://www.instagram.com/trax_newsng
   - Facebook: https://www.facebook.com/profile.php?id=61593926825413

@@ -14,7 +14,7 @@ export const siteConfig = {
   url: SITE_URL,
   locale: 'en_US',
   alternateLocales: ['en_NG', 'en_GB', 'en_KE', 'en_ZA'],
-  twitter: '@traxnewsng',
+  twitter: '@trax_newsng',
   ogImage: DEFAULT_OG_IMAGE_ABSOLUTE,
 } as const
 
@@ -211,7 +211,7 @@ export function articleJsonLd(article: {
         url: `${siteConfig.url}/icon.svg`,
       },
       sameAs: [
-        'https://x.com/traxnewsng',
+        'https://x.com/trax_newsng',
         'https://www.instagram.com/trax_newsng',
         'https://www.facebook.com/profile.php?id=61593926825413',
         'https://youtube.com/@traxnewsng',
@@ -284,7 +284,7 @@ export function organizationJsonLd() {
     url: siteConfig.url,
     logo: `${siteConfig.url}/icon.svg`,
     sameAs: [
-      'https://x.com/traxnewsng',
+      'https://x.com/trax_newsng',
       'https://www.instagram.com/trax_newsng',
       'https://www.facebook.com/profile.php?id=61593926825413',
       'https://youtube.com/@traxnewsng',

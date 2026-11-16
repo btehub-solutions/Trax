@@ -112,8 +112,9 @@ export default function ArticleReader({ article, related, prev, next, isPreview 
   const shareX = () => {
     const url = getShareUrl()
     window.open(
-      `https://twitter.com/intent/tweet?text=${encodeURIComponent(article.title)}&url=${encodeURIComponent(url)}&via=traxnewsng`,
+      `https://x.com/intent/tweet?text=${encodeURIComponent(article.title)}&url=${encodeURIComponent(url)}&via=trax_newsng`,
       '_blank',
+      'noopener,noreferrer',
     )
   }
 

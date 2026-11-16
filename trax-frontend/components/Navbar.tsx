@@ -202,7 +202,7 @@ export default function Navbar() {
               {/* Social media links in main Menu Bar */}
               <motion.a
                 id="navbar-twitter"
-                href="https://x.com/traxnewsng?s=11"
+                href="https://x.com/trax_newsng"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Follow us on X / Twitter"
