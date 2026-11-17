@@ -377,10 +377,18 @@ export default function DashboardPage() {
       return;
     }
 
+    // Build a clean payload: use `undefined` (not `null`) for empty optional
+    // fields so they are omitted from the JSON body. The backend's strict
+    // ValidationPipe rejects `null` on @IsDateString / @IsString validators.
     const payload = {
       ...formData,
-      publishedAt: formData.publishedAt ? new Date(formData.publishedAt).toISOString() : null,
-      partnerId: formData.partnerId || null,
+      image: formData.image || undefined,
+      readTime: formData.readTime || undefined,
+      officialLink: formData.officialLink || undefined,
+      partnerId: formData.partnerId || undefined,
+      publishedAt: formData.publishedAt
+        ? new Date(formData.publishedAt).toISOString()
+        : undefined,
     };
 
     try {
