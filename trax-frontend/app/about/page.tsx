@@ -3,7 +3,7 @@ import Link from 'next/link'
 import PlatformPageShell from '@/components/ui/PlatformPageShell'
 import PlatformPageIntro from '@/components/ui/PlatformPageIntro'
 import { SectionBand, SectionMarker } from '@/design-system/components'
-import { pageMetadata } from '@/lib/seo'
+import { pageMetadata, siteConfig } from '@/lib/seo'
 export const revalidate = 60
 
 export const metadata: Metadata = pageMetadata({
@@ -102,8 +102,8 @@ export default function AboutPage() {
             </p>
             <p className="type-excerpt">
               Email{' '}
-              <a href="mailto:traxnewsng@gmail.com" className="ds-accent-link">
-                traxnewsng@gmail.com
+              <a href={`mailto:${siteConfig.email}`} className="ds-accent-link">
+                {siteConfig.email}
               </a>{' '}
               or explore{' '}
               <Link href="/advertise" className="ds-accent-link">

@@ -6,6 +6,7 @@ import PlatformPageShell from '@/components/ui/PlatformPageShell'
 import PlatformPageIntro from '@/components/ui/PlatformPageIntro'
 import { MotionButton, SectionBand, SectionMarker } from '@/design-system/components'
 import { Icon } from '@/design-system/icons'
+import { siteConfig } from '@/lib/seo'
 
 const packages = [
   {
@@ -136,8 +137,8 @@ export default function AdvertisePageLayout() {
             <p className="ds-premium-panel__title">Start a partnership</p>
             <p className="ds-premium-panel__desc">
               Fill out the form below or email{' '}
-              <a href="mailto:traxnewsng@gmail.com" className="ds-accent-link">
-                traxnewsng@gmail.com
+              <a href={`mailto:${siteConfig.email}`} className="ds-accent-link">
+                {siteConfig.email}
               </a>{' '}
               and we will follow up with our sponsorship deck.
             </p>

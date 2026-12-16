@@ -4,6 +4,7 @@ import PlatformPageShell from '@/components/ui/PlatformPageShell'
 import PlatformPageIntro from '@/components/ui/PlatformPageIntro'
 import { SectionBand, SectionMarker } from '@/design-system/components'
 import { Icon } from '@/design-system/icons'
+import { siteConfig } from '@/lib/seo'
 import {
   CareersApplyHeaderAction,
   CareersApplyFooterAction,
@@ -22,7 +23,7 @@ const openRoles = [
     title: 'Contributing Tech Journalist',
     location: 'Remote (Nigeria / Pan-Africa / Global)',
     type: 'Contributor · Flexible Hours',
-    email: 'traxnewsng@gmail.com',
+    email: siteConfig.email,
     subject: 'Application: Contributing Tech Journalist',
     overview:
       'We are seeking skilled, research-driven tech journalists to join the Trax newsroom. In this role, you will write high-impact stories, founder profiles, and ecosystem dispatches covering technology, startups, and capital flows across Nigeria, Africa, and global frontiers.',

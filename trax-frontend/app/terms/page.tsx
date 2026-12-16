@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import LegalPageLayout from '@/components/ui/LegalPageLayout'
+import { siteConfig } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Terms of Service | Trax',
@@ -63,7 +64,7 @@ export default function TermsOfServicePage() {
       <h2>7. Contact us</h2>
       <p>
         If you have questions or concerns about these Terms of Service, please contact us at{' '}
-        <strong>traxnewsng@gmail.com</strong>.
+        <strong>{siteConfig.email}</strong>.
       </p>
     </LegalPageLayout>
   )

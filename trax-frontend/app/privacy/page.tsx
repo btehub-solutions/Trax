@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import LegalPageLayout from '@/components/ui/LegalPageLayout'
+import { siteConfig } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Privacy Policy | Trax',
@@ -12,7 +13,7 @@ export default function PrivacyPolicyPage() {
       <p>
         Welcome to Trax. We are committed to protecting your personal information and your right
         to privacy. If you have any questions or concerns about this policy or our practices with
-        regard to your personal info, please contact us at traxnewsng@gmail.com.
+        regard to your personal info, please contact us at {siteConfig.email}.
       </p>
 
       <h2>1. Information we collect</h2>
@@ -55,7 +56,7 @@ export default function PrivacyPolicyPage() {
       <h2>6. Contact us</h2>
       <p>
         If you have questions or comments about this Privacy Policy, please email us at{' '}
-        <strong>traxnewsng@gmail.com</strong>.
+        <strong>{siteConfig.email}</strong>.
       </p>
     </LegalPageLayout>
   )

@@ -15,6 +15,7 @@ export const siteConfig = {
   locale: 'en_US',
   alternateLocales: ['en_NG', 'en_GB', 'en_KE', 'en_ZA'],
   twitter: '@trax_newsng',
+  email: 'hello@trax.ng',
   ogImage: DEFAULT_OG_IMAGE_ABSOLUTE,
 } as const
 
@@ -291,7 +292,7 @@ export function organizationJsonLd() {
       'https://www.linkedin.com/in/traxnewsng',
     ],
     description: siteConfig.description,
-    email: 'traxnewsng@gmail.com',
+    email: siteConfig.email,
     areaServed: [
       { '@type': 'Country', name: 'Nigeria' },
       { '@type': 'Continent', name: 'Africa' },

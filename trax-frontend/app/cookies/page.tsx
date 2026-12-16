@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import LegalPageLayout from '@/components/ui/LegalPageLayout'
+import { siteConfig } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Cookie Policy | Trax',
@@ -64,7 +65,7 @@ export default function CookiePolicyPage() {
       <h2>6. Contact us</h2>
       <p>
         If you have questions about our use of cookies or other tracking technologies, please
-        email us at <strong>traxnewsng@gmail.com</strong>.
+        email us at <strong>{siteConfig.email}</strong>.
       </p>
     </LegalPageLayout>
   )

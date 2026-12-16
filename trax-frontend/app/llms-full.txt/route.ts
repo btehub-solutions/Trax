@@ -29,7 +29,7 @@ This document provides a comprehensive textual index of Trax's coverage of tech 
 - **Name**: Trax Media Ltd
 - **Domain**: ${SITE_URL}
 - **Focus**: Nigerian Startups, African Venture Capital, Pan-African Innovation, Global Tech Corridors, Tech Policy, Events & Ecosystem Intelligence
-- **Editorial Email**: traxnewsng@gmail.com
+- **Editorial Email**: ${siteConfig.email}
 - **Verified Social Media**:
   - X (Twitter): https://x.com/trax_newsng
   - LinkedIn: https://www.linkedin.com/in/traxnewsng

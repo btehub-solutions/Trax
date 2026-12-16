@@ -42,7 +42,7 @@ export async function GET() {
       '      <description>' + escapeXml(article.excerpt ?? '') + '</description>',
       '      <pubDate>' + pubDate + '</pubDate>',
       '      <category>' + escapeXml(article.category) + '</category>',
-      '      <author>trax@trax.ng (' + escapeXml(article.author) + ')</author>',
+      '      <author>' + siteConfig.email + ' (' + escapeXml(article.author) + ')</author>',
       mediaTags,
       '    </item>',
     ].filter(Boolean).join('\n')

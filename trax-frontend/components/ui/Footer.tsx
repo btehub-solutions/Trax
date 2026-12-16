@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { motion, AnimatePresence } from 'framer-motion'
 import { MotionButton } from '@/design-system/components'
 import { primaryNav, menuSocials } from '@/lib/navigation'
+import { siteConfig } from '@/lib/seo'
 import {
   NEWSLETTER_ALREADY_TEXT,
   NEWSLETTER_ALREADY_TITLE,
@@ -73,8 +74,8 @@ export default function Footer() {
             <p className="ds-site-footer__tagline">
               African &amp; global tech intelligence tracking startups, venture capital, innovators, and policy.
             </p>
-            <a href="mailto:traxnewsng@gmail.com" className="ds-footer-link ds-site-footer__email">
-              traxnewsng@gmail.com
+            <a href={`mailto:${siteConfig.email}`} className="ds-footer-link ds-site-footer__email">
+              {siteConfig.email}
             </a>
           </div>
         </div>
