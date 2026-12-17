@@ -150,18 +150,18 @@ export default function Navbar() {
                 )
               })}
               <a
-                href="https://jobs.trax.ng"
+                href="https://echo.trax.ng/"
                 target="_blank"
                 rel="noopener noreferrer"
-                id="navbar-link-jobs"
+                id="navbar-link-echo"
                 className="relative flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[13px] font-medium tracking-wide transition-colors duration-200 hover:text-accent"
                 style={{
                   color: 'var(--fg-muted)',
                   fontFamily: 'var(--font-family-ui)',
                 }}
-                aria-label="Trax Jobs (opens in new tab)"
+                aria-label="Echo by Trax (opens in new tab)"
               >
-                <span>Jobs</span>
+                <span>Echo</span>
                 <span
                   className="text-[9px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded leading-none text-white"
                   style={{ backgroundColor: 'var(--accent)' }}
@@ -425,7 +425,7 @@ export default function Navbar() {
                 animate="visible"
               >
                 <a
-                  href="https://jobs.trax.ng"
+                  href="https://echo.trax.ng/"
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => setMenuOpen(false)}
@@ -434,10 +434,10 @@ export default function Navbar() {
                     color: 'var(--fg-muted)',
                     fontFamily: 'var(--font-family-ui)',
                   }}
-                  aria-label="Trax Jobs (opens in new tab)"
+                  aria-label="Echo by Trax (opens in new tab)"
                 >
                   <span className="flex items-center gap-1.5">
-                    <span>Jobs</span>
+                    <span>Echo</span>
                     <span
                       className="text-[9px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded leading-none text-white"
                       style={{ backgroundColor: 'var(--accent)' }}

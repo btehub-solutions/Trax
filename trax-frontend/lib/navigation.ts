@@ -128,7 +128,7 @@ export const menuGroups: MenuGroup[] = [
     links: [
       { label: 'About Trax', href: '/about' },
       { label: 'Advertise with Us', href: '/advertise' },
-      { label: 'Trax Jobs (Tech Careers)', href: 'https://jobs.trax.ng' },
+      { label: 'Echo by Trax', href: 'https://echo.trax.ng/' },
       { label: 'Meet the Team', href: '/team' },
       { label: 'Join the Team', href: '/careers' },
       { label: 'Publisher Dashboard', href: '/dashboard' },

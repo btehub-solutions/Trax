@@ -167,14 +167,14 @@ export default function Nav() {
               })}
               <span className="inline-flex items-center">
                 <a
-                  href="https://jobs.trax.ng"
+                  href="https://echo.trax.ng/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  id="nav-link-jobs"
+                  id="nav-link-echo"
                   className="ds-category-link inline-flex items-center gap-1.5 font-medium"
-                  aria-label="Trax Jobs: Tech Opportunities in Africa (opens in new tab)"
+                  aria-label="Echo by Trax (opens in new tab)"
                 >
-                  <span>Jobs</span>
+                  <span>Echo</span>
                   <span
                     className="text-[9px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded leading-none"
                     style={{

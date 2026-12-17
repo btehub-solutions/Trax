@@ -90,14 +90,14 @@ export default function SiteMenuOverlay({
                 )
               })}
               <a
-                href="https://jobs.trax.ng"
+                href="https://echo.trax.ng/"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={onClose}
                 className="ds-site-menu__section-link inline-flex items-center gap-1.5"
-                aria-label="Trax Jobs: Tech Opportunities in Africa (opens in new tab)"
+                aria-label="Echo by Trax (opens in new tab)"
               >
-                <span>Jobs</span>
+                <span>Echo</span>
                 <span
                   className="text-[9px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded leading-none"
                   style={{

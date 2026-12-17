@@ -19,7 +19,7 @@ const companyLinks = [
   { label: 'About', href: '/about' },
   { label: 'Team', href: '/team' },
   { label: 'Advertise', href: '/advertise' },
-  { label: 'Trax Jobs ↗', href: 'https://jobs.trax.ng', external: true },
+  { label: 'Echo ↗', href: 'https://echo.trax.ng/', external: true },
   { label: 'Careers (Newsroom)', href: '/careers' },
   { label: 'Contact', href: '/about#contact' },
 ]

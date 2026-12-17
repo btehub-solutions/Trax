@@ -54,21 +54,21 @@ export default function CareersPage() {
           <div>
             <div className="flex items-center gap-2 mb-1">
               <span className="text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-[var(--brand-primary)] text-white font-ui">
-                Trax Jobs Portal
+                Echo by Trax
               </span>
               <span className="text-xs font-semibold text-[var(--neutral-text-muted)] font-ui">Ecosystem Network</span>
             </div>
             <p className="text-sm font-medium text-[var(--neutral-text-high)] font-ui m-0">
-              Looking for engineering, product, or leadership roles across African tech startups?
+              Discover tech events, meetups, and ecosystem gatherings across Africa.
             </p>
           </div>
           <a
-            href="https://jobs.trax.ng"
+            href="https://echo.trax.ng/"
             target="_blank"
             rel="noopener noreferrer"
             className="ds-btn ds-btn--sm ds-btn--primary shrink-0 inline-flex items-center gap-1.5 font-ui"
           >
-            <span>Explore Tech Jobs</span>
+            <span>Explore Echo</span>
             <svg
               className="w-3.5 h-3.5"
               viewBox="0 0 24 24"
